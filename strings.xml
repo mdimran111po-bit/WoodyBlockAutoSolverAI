@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Woody Block Auto Solver AI</string>
+    <string name="accessibility_description">Allows the user-started solver to perform block drag gestures in the game.</string>
+</resources>
